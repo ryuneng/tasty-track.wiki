@@ -1,4 +1,4 @@
-# [🏡 Home](https://github.com/wanted-all-clear/tasty-track/wiki)
+# [🏡 Home](https://github.com/ryuneng/tasty-track/wiki)
 ### 💥 트러블 슈팅
   * [원본 데이터를 가공 데이터에 저장하는 과정에서 발생한 6가지 주소 관련 문제](https://github.com/ryuneng/tasty-track/wiki/%EC%9B%90%EB%B3%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EA%B0%80%EA%B3%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%97%90-%EC%A0%80%EC%9E%A5%ED%95%98%EB%8A%94-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-6%EA%B0%80%EC%A7%80-%EC%A3%BC%EC%86%8C-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C)
   * [Spring Batch 구현 중에 발생한 오류](https://github.com/ryuneng/tasty-track/wiki/Spring-Batch-%EA%B5%AC%ED%98%84-%EC%A4%91%EC%97%90-%EB%B0%9C%EC%83%9D%ED%95%9C-%EC%98%A4%EB%A5%98)
