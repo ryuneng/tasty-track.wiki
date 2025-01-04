@@ -10,3 +10,5 @@
   * [Spring Batch를 도입한 이유](https://github.com/ryuneng/tasty-track/wiki/Spring-Batch%EB%A5%BC-%EB%8F%84%EC%9E%85%ED%95%9C-%EC%9D%B4%EC%9C%A0)
   * [Entity 클래스의 PK 필드 타입 (Long vs int)](https://github.com/ryuneng/tasty-track/wiki/Entity-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%9D%98-PK-%ED%95%84%EB%93%9C-%ED%83%80%EC%9E%85-(Long-vs-int))
   * [위도, 경도의 데이터 타입 (Double vs Decimal)](https://github.com/ryuneng/tasty-track/wiki/%EC%9C%84%EB%8F%84,-%EA%B2%BD%EB%8F%84%EC%9D%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%80%EC%9E%85-(Double-vs-Decimal))
+
+<br>
